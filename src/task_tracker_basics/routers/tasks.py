@@ -86,4 +86,4 @@ async def summarize_task(
             detail="AI service is unavailable",
         ) from exc
 
-    return TaskSummaryResponse(task_id=task.id, summary=summary)
+    return TaskSummaryResponse(id=task.id, summary=summary)
