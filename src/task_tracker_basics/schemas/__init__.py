@@ -8,4 +8,5 @@ __all__ = ["UserCreate",
            "TaskResponse", 
            "TaskUpdate",
            "TokenResponse",
-           "RefreshRequest"]
+           "RefreshRequest",
+           "TaskSummaryResponse"]

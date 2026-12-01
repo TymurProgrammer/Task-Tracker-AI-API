@@ -27,7 +27,7 @@ async def get_current_user(
     except jwt.InvalidTokenError:
         raise credentials_exception
 
-    user = await get_user_by_id(UserORM)
+    user = await get_user_by_id(session= session,user_id=user_id)
     if user is None:
         raise credentials_exception
     return user
