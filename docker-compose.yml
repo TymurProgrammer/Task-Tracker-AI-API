@@ -1,6 +1,8 @@
 services:
   db:
     image: postgres:17
+    ports:
+      - "5434:5432"
     environment:
       POSTGRES_USER: tasks
       POSTGRES_PASSWORD: tasks
