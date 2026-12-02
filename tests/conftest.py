@@ -12,7 +12,7 @@ from task_tracker_basics.services import AIServiceError, get_ai_client
 
 TEST_DATABASE_URL = os.getenv(
     "TEST_DATABASE_URL",
-    "postgresql+asyncpg://tasks:tasks@localhost:5433/task_tracker_test",
+    "postgresql+asyncpg://tasks:tasks@localhost:5434/task_tracker_test",
 )
 
 

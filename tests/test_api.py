@@ -3,7 +3,7 @@ from unittest.mock import AsyncMock, MagicMock
 from task_tracker_basics.main import app
 from task_tracker_basics.services import GeminiClient, get_ai_client
 
-from .configuration_tests import FailingAIClient
+from .conftest import FailingAIClient
 
 
 async def test_register_and_login(client):
