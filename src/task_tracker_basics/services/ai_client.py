@@ -34,7 +34,7 @@ class GeminiClient:
             response = await self._client.models.generate_content(
                 model = self.model_name,
                 contents=prompt,
-                config=types.GenerateContentConfig(thinkng_config=types.ThinkingConfig(thinking_level="low")),
+                config=types.GenerateContentConfig(thinking_config=types.ThinkingConfig(thinking_level="low")),
             )
         except (APIError, httpx.TimeoutException) as e:
             raise AIServiceError(f"AI-provider raised exception {e.code}") from e
